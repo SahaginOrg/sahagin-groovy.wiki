@@ -27,3 +27,7 @@ dependencies {
     compile 'org.sahagin:sahagin-groovy:**'
 }
 ```
+
+### If you use jar file directory
+
+Download sahagin-groovy-**.zip from [here]() and add all jar files in the zip file to the Groovy class path.
