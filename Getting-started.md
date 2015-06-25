@@ -30,4 +30,4 @@ dependencies {
 
 ### If you use jar file directory
 
-Download sahagin-groovy-**.zip from [here]() and add all jar files in the zip file to the Groovy class path.
+Download sahagin-groovy-**.zip from [here](https://github.com/SahaginOrg/sahagin-groovy/releases) and add all jar files in the zip file to the Groovy class path.
