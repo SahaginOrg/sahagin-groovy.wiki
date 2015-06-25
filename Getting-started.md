@@ -1,1 +1,1 @@
-## 1. sahagin.jar dependency and JVM argument setting
+## 1. sahagin.jar dependency
