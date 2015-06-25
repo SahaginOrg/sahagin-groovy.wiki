@@ -1,5 +1,7 @@
 ## 1. sahagin.jar dependency
 
+Unlike [Sahagin-Java](https://github.com/SahaginOrg/sahagin-java), Sahagin-Groovy does not require any additional JVM argument.
+
 ### If you use Maven
 
 Add dependency to your pom.xml file.
@@ -10,7 +12,18 @@ Add dependency to your pom.xml file.
     <groupId>org.sahagin</groupId>  
     <artifactId>sahagin-groovy</artifactId>  
     <!-- use the current latest version --> 
-    <version>0.8</version> 
+    <version>**</version> 
   </dependency>
 </dependencies>
+```
+
+### If you use Gradle
+
+Add dependency to your build.gradle file.
+
+```groovy
+dependencies {
+    // use the current latest version
+    compile 'org.sahagin:sahagin-groovy:**'
+}
 ```
