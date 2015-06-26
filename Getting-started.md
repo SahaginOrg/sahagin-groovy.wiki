@@ -31,3 +31,9 @@ dependencies {
 ### If you use jar file directory
 
 Download sahagin-groovy-**.zip from [here](https://github.com/SahaginOrg/sahagin-groovy/releases) and add all jar files in the zip file to the Groovy class path.
+
+## 2. Add annotations
+
+Add @PageDoc annotations to your page object class declarations, and add @TestDoc annotations to your page object methods or any other methods.
+
+
