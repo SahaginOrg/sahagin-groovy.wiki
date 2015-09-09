@@ -1,3 +1,5 @@
+The set up step to use Sahagin-Groovy with Geb.
+
 ## 1. sahagin-groovy.jar dependency
 
 Unlike [Sahagin-Java](https://github.com/SahaginOrg/sahagin-java), Sahagin-Groovy does not require any additional JVM argument.
@@ -34,39 +36,7 @@ Download sahagin-groovy-**.zip from [here](https://github.com/SahaginOrg/sahagin
 
 ## 2. Add annotations
 
-Add @PageDoc annotations to your page object class declarations, and add @TestDoc annotations to your page object methods or any other methods.
-
-```Groovy
-import org.sahagin.runlib.external.PageDoc
-import org.sahagin.runlib.external.TestDoc
-
-@PageDoc("Contact page")
-class ContactPage {
-
-    @TestDoc("set name '{name}'")
-    void setName(String name) {
-        ....
-    }
-
-    @TestDoc("name")
-    String getName() {
-        ....
-    }
-
-    @TestDoc("set mail address '{0}'")
-    public void setMail(String email) {
-        ....
-    }
-
-    ....
-}
-```
-
-- Methods or classes without the annotations are also displayed on the Sahagin report, so you don't need to add the annotations to all your classes and methods.
-- Use {parameter name} or {parameter index start from 0} to include method argument information in @TestDoc
-- @TestDoc description of the get methods such as "getName" method should be noun such as "name" rather than verb such as "get name". Then, assertEquals(contactPage.getName(), 'user A') becomes "check that name equals to 'user A'", for example.
-
-We think maybe you want to use Sahagin with Geb. If you use Geb and it's page object, you can add test method descriptions by adding "testDoc" option to content DSL as below:
+Add @PageDoc annotations to your Geb page object class declarations, add "testDoc" options to content DSLs.
 
 ```Groovy
 import geb.Page
@@ -81,9 +51,53 @@ class ContactPage extends Page {
         mail (testDoc: "mail address") { $(name: "your-mail") }
         ....
     }
-    
+
     ....
 }
 ```
+
+You can also add @TestDoc annotations to test methods just like Sahagin-Java, see [2. Add annotations](https://github.com/SahaginOrg/sahagin-java/wiki/Getting-started#2-add-annotations).
+
+Content DSLs without testDoc option, or classes or methods without the annotations, are also displayed on the Sahagin report, so you don't need to add them to all your content DSLs, classes and methods.
+
+## 3. Screen capture set up
+
+To take screen captures, call GebAdapter.setAdapter method with Geb Browser instance used in each test at Spock setup method or JUnit @Before method or other test set up method.
+
+The following code is Geb and Spock example:
+
+```Groovy
+import geb.spock.GebSpec
+import org.sahagin.groovy.runlib.external.adapter.geb.GebAdapter
+
+class SampleSpec extends GebSpec {
+
+    def setUp() {
+        GebAdapter.setAdapter(getBrowser())
+    }
+
+    ....
+}
+```
+
+and the following code is Geb and JUnit4 example:
+
+```Groovy
+import geb.junit4.GebTest
+import org.sahagin.groovy.runlib.external.adapter.geb.GebAdapter
+
+class SampleSpec extends GebTest {
+
+    @Before
+    void setup() {
+        GebAdapter.setAdapter(getBrowser())
+    }
+
+    ....
+}
+```
+
+## 4. Create configuration file sahagin.yml
+
 
 Document Work In Progress
