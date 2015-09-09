@@ -1,4 +1,4 @@
-## 1. sahagin.jar dependency
+## 1. sahagin-groovy.jar dependency
 
 Unlike [Sahagin-Java](https://github.com/SahaginOrg/sahagin-java), Sahagin-Groovy does not require any additional JVM argument.
 
@@ -36,6 +36,35 @@ Download sahagin-groovy-**.zip from [here](https://github.com/SahaginOrg/sahagin
 
 Add @PageDoc annotations to your page object class declarations, and add @TestDoc annotations to your page object methods or any other methods.
 
+```Groovy
+import org.sahagin.runlib.external.PageDoc
+import org.sahagin.runlib.external.TestDoc
+
+@PageDoc("Contact page")
+class ContactPage {
+
+    @TestDoc("set name '{name}'")
+    void setName(String user) {
+        ....
+    }
+
+    @TestDoc("name")
+    String getName() {
+        ....
+    }
+
+    @TestDoc("set mail address '{0}'")
+    public void setMail(String email) {
+        ....
+    }
+
+    ....
+}
+```
+
+- Methods or classes without the annotations are also displayed on the Sahagin report, so you don't need to add the annotations to all your classes and methods.
+- Use {parameter name} or {parameter index start from 0} to include method argument information in @TestDoc
+- @TestDoc description of the get methods such as "getName" method should be noun such as "name" rather than verb such as "get name". Then, assertEquals(contactPage.getName(), 'user A') becomes "check that name equals to 'user A'", for example.
+
+
 Document Work In Progress
-
-
