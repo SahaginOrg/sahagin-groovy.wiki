@@ -99,5 +99,26 @@ class SampleSpec extends GebTest {
 
 ## 4. Create configuration file sahagin.yml
 
+Create a file "sahagin.yml" on the Groovy project root directory.
+
+Then change the "testDir" value to the directory your test files are located.
+
+# Sahagin configuration file written by YAML style.
+
+```yaml
+groovy:
+  # Root directory of test Groovy files
+  # (absolute path or relative path from this YAML file).
+  # All test methods and methods or content DSLs with TestDoc 
+  # must be located under this directory.
+  testDir: src/test/java
+```
+
+## 5. Run test and generate report
+
+Run your Spock or JUnit tests.
+
+After the tests run, the HTML report sahagin-rerpot/index.html is generated on the sahagin.yml directory.
+
 
 Document Work In Progress
