@@ -103,9 +103,9 @@ Create a file "sahagin.yml" on the Groovy project root directory.
 
 Then change the "testDir" value to the directory your test files are located.
 
+```yaml
 # Sahagin configuration file written by YAML style.
 
-```yaml
 groovy:
   # Root directory of test Groovy files
   # (absolute path or relative path from this YAML file).
