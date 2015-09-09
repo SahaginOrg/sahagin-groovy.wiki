@@ -44,7 +44,7 @@ import org.sahagin.runlib.external.TestDoc
 class ContactPage {
 
     @TestDoc("set name '{name}'")
-    void setName(String user) {
+    void setName(String name) {
         ....
     }
 
@@ -66,5 +66,24 @@ class ContactPage {
 - Use {parameter name} or {parameter index start from 0} to include method argument information in @TestDoc
 - @TestDoc description of the get methods such as "getName" method should be noun such as "name" rather than verb such as "get name". Then, assertEquals(contactPage.getName(), 'user A') becomes "check that name equals to 'user A'", for example.
 
+We think maybe you want to use Sahagin with Geb. If you use Geb and it's page object, you can add test method descriptions by adding "testDoc" option to content DSL as below:
+
+```Groovy
+import geb.Page
+import org.sahagin.runlib.external.PageDoc
+import org.sahagin.runlib.external.TestDoc
+
+@PageDoc("Contact page")
+class ContactPage extends Page {
+    static url = "...."
+    static content = {
+        name (testDoc: "name") { $(name: "your-name") }
+        mail (testDoc: "mail address") { $(name: "your-mail") }
+        ....
+    }
+    
+    ....
+}
+```
 
 Document Work In Progress
