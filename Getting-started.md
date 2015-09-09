@@ -120,5 +120,6 @@ Run your Spock or JUnit tests.
 
 After the tests run, the HTML report sahagin-rerpot/index.html is generated on the sahagin.yml directory.
 
+<img src="https://github.com/SahaginOrg/sahagin-groovy/blob/master/wiki-images/SahaginEclipseGroovyProject.jpg" height="300px"/>
 
 Document Work In Progress
