@@ -72,7 +72,7 @@ import org.sahagin.groovy.runlib.external.adapter.geb.GebAdapter
 
 class SampleSpec extends GebSpec {
 
-    def setUp() {
+    def setup() {
         GebAdapter.setAdapter(getBrowser())
     }
 
@@ -89,7 +89,7 @@ import org.sahagin.groovy.runlib.external.adapter.geb.GebAdapter
 class SampleSpec extends GebTest {
 
     @Before
-    void setup() {
+    void setUp() {
         GebAdapter.setAdapter(getBrowser())
     }
 
