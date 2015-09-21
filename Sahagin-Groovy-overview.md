@@ -18,7 +18,7 @@ and this is the Spock and Geb test code with the page object:
 
 (TODO)
 
-After executing the test, the HTML report is generated. (This example test seemed to have failed.)
+After executing the test, the HTML report is generated. (This report shows the test has failed.)
 
 <img src="https://github.com/SahaginOrg/sahagin-groovy/blob/master/wiki-images/SahaginReport.jpg" height="400px" />
 
