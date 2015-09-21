@@ -62,7 +62,7 @@ Content DSLs without testDoc option, or classes or methods without the annotatio
 
 ## 3. Screen capture set up
 
-To take screen captures, call GebAdapter.setAdapter method with Geb Browser instance used in each test at Spock setup method or JUnit @Before method or other test set up method.
+To take screen captures, call GebAdapter.setAdapter method with Geb Browser instance used in each test at Spock setup method or JUnit4 @Before method or other test set up method.
 
 The following code is Geb and Spock example:
 
@@ -111,12 +111,19 @@ groovy:
   # (absolute path or relative path from this YAML file).
   # All test methods and methods or content DSLs with TestDoc 
   # must be located under this directory.
-  testDir: src/test/java
+  testDir: src/test/groovy
+```
+
+If you use not Spock but JUnit4, you must add the following additional entry:
+
+```yaml
+groovy:
+   testFramework: jUnit4
 ```
 
 ## 5. Run test and generate report
 
-Run your Spock or JUnit tests.
+Run your Spock or JUnit4 tests.
 
 After the tests run, the HTML report sahagin-rerpot/index.html is generated on the sahagin.yml directory.
 
