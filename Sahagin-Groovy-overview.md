@@ -20,7 +20,7 @@ and this is the Spock and Geb test code with the page object:
 
 After executing the test, the HTML report is generated.
 
-<img src="https://github.com/SahaginOrg/sahagin-groovy/blob/master/wiki-images/SahaginReport.jpg" height="350px" />
+<img src="https://github.com/SahaginOrg/sahagin-groovy/blob/master/wiki-images/SahaginReport.jpg" height="400px" />
 
 ## Supported environments
 
