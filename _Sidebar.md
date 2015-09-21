@@ -2,3 +2,4 @@
 - [[Sahagin-Groovy overview]]
 - [[Getting started]]
 - [[Various features]]
+    - [[Sahagin-Groovy cofiguration YAML]]
