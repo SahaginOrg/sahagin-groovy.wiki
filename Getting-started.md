@@ -137,4 +137,4 @@ Set up the plug-in according to [6. Set up Jenkins plug-in](https://github.com/S
 
 ## Next Step
 
-(TODO)
+If you want to know more about Sahagin-Groovy features, go to [[Various features]].
