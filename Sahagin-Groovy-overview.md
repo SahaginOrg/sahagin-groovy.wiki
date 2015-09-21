@@ -6,6 +6,22 @@ Sahagin-Groovy supports Geb, Spock, JUnit4, and can easily generate their result
 
 See [Sahagin overview](https://github.com/SahaginOrg/sahagin-java/wiki/Sahagin-overview) for more information about Sahagin.
 
+## Spock and Geb page object example
+
+Let's dig in with Spock and Geb page object example.
+
+This is the Geb page object class with Sahagin-Groovy testDoc:
+
+(TODO)
+
+and this is the Spock and Geb test code with the page object:
+
+(TODO)
+
+After executing the test, the HTML report is generated.
+
+(TODO)
+
 ## Supported environments
 
 The current latest version of Sahagin-Groovy supports:
