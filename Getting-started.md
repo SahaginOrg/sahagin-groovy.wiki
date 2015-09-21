@@ -14,7 +14,7 @@ Add dependency to your pom.xml file.
     <groupId>org.sahagin</groupId>  
     <artifactId>sahagin-groovy</artifactId>  
     <!-- use the current latest version --> 
-    <version>**</version> 
+    <version>(TODO)</version>
   </dependency>
 </dependencies>
 ```
@@ -26,13 +26,13 @@ Add dependency to your build.gradle file.
 ```groovy
 dependencies {
     // use the current latest version
-    compile 'org.sahagin:sahagin-groovy:**'
+    compile 'org.sahagin:sahagin-groovy:(TODO)'
 }
 ```
 
 ### If you use jar file directory
 
-Download sahagin-groovy-**.zip from [here](https://github.com/SahaginOrg/sahagin-groovy/releases) and add all jar files in the zip file to the Groovy class path.
+Download sahagin-groovy-(TODO).zip from [here](https://github.com/SahaginOrg/sahagin-groovy/releases) and add all jar files in the zip file to the Groovy class path.
 
 ## 2. Add annotations
 
