@@ -22,7 +22,7 @@ class ContactPage extends Page {
         organization (testDoc: "organization"){ $(name: "your-organization") }
         subject (testDoc: "subject"){ $(name: "your-subject") }
         message (testDoc: "inquiry content") { $(name: "your-message") }
-        sendButton { $("input.wpcf7-submit")}
+        sendButton { $("input.wpcf7-submit") }
         sucessMessage { $(name: "success-message") }
     }
     
