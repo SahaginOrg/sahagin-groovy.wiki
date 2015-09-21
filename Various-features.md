@@ -1,1 +1,1 @@
-See [Various features](https://github.com/SahaginOrg/sahagin-java/wiki/Various-features).
+See [here](https://github.com/SahaginOrg/sahagin-java/wiki/Various-features).
