@@ -4,3 +4,4 @@ Sahagin-Groovy is Groovy implementation for [Sahagin](https://github.com/Sahagin
 
 - [[Sahagin-Groovy overview]]
 - [[Getting started]]
+- [[Various features]]
