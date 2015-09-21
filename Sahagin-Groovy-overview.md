@@ -12,12 +12,48 @@ Let's dig in with Spock and Geb page object example.
 
 This is the Geb page object class with Sahagin-Groovy testDoc:
 
-(TODO)
+```Groovy
+@PageDoc("Contact page")
+class ContactPage extends Page {
+    static url = "http://www-demo.trident-qa.com/en/contact"
+    static content = {
+        name (testDoc: "name") { $(name: "your-name") }
+        mail (testDoc: "mail address") { $(name: "your-email") }
+        organization (testDoc: "organization"){ $(name: "your-organization") }
+        subject (testDoc: "subject"){ $(name: "your-subject") }
+        message (testDoc: "inquiry content") { $(name: "your-message") }
+        sendButton { $("input.wpcf7-submit")}
+        sucessMessage { $(name: "success-message") }
+    }
+    
+    @TestDoc("send inquiry")
+    void send() {
+        sendButton.click()
+    }
+}
+```
 
 and this is the Spock and Geb test code with the page object:
 
-(TODO)
+```Groovy
+def "inquiry should success"() {
+    setup: "switch to contact page"
+    to ContactPage
 
+    when: "set test input"
+    name = "test user"
+    mail = "***@***.com"
+    organization = "TRIDENT Inc."
+    subject = "test"
+    message = "this is test inquiry"
+
+    and: "send test input"
+    send()
+
+    then: "message is shown"
+    sucessMessage == "message is successfully sent"
+}
+```
 After executing the test, the HTML report is generated. (This report shows the test has failed.)
 
 <img src="https://github.com/SahaginOrg/sahagin-groovy/blob/master/wiki-images/SahaginReport.jpg" height="400px" />
