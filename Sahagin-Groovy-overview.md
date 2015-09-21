@@ -10,7 +10,7 @@ See [Sahagin overview](https://github.com/SahaginOrg/sahagin-java/wiki/Sahagin-o
 
 The current latest version of Sahagin-Groovy supports:
 
-- Groovy(TODO) or later
+- Groovy2.4 or later. Maybe it also works with older version Groovy, but it is unconfirmed. 
 - Spock, JUnit4
 - Geb
 
