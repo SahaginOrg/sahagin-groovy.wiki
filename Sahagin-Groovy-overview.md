@@ -31,3 +31,7 @@ The current latest version of Sahagin-Groovy supports:
 - Geb
 
 If you want support for other test frameworks or languages, please request us by creating new [issue](https://github.com/SahaginOrg/sahagin-groovy/issues).
+
+## Next step
+
+The next step is [[Getting started]].
