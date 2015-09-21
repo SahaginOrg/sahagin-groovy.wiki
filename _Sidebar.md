@@ -1,3 +1,4 @@
 - [[Home]]
 - [[Sahagin-Groovy overview]]
 - [[Getting started]]
+- [[Various features]]
