@@ -23,7 +23,7 @@ class ContactPage extends Page {
         subject (testDoc: "subject"){ $(name: "your-subject") }
         message (testDoc: "inquiry content") { $(name: "your-message") }
         sendButton { $("input.wpcf7-submit") }
-        sucessMessage { $(name: "success-message") }
+        successMessage { $(name: "success-message") }
     }
     
     @TestDoc("send inquiry")
@@ -51,7 +51,7 @@ def "inquiry should success"() {
     send()
 
     then: "message is shown"
-    sucessMessage == "message is successfully sent"
+    successMessage == "message is successfully sent"
 }
 ```
 After executing the test, the HTML report is generated. (This report shows the test has failed.)
