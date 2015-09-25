@@ -4,6 +4,17 @@ The set up step to use Sahagin-Groovy with Geb.
 
 Unlike [Sahagin-Java](https://github.com/SahaginOrg/sahagin-java), Sahagin-Groovy does not require any additional JVM argument.
 
+### If you use Gradle
+
+Add dependency to your build.gradle file.
+
+```groovy
+dependencies {
+    // use the current latest version
+    compile 'org.sahagin:sahagin-groovy:(TODO)'
+}
+```
+
 ### If you use Maven
 
 Add dependency to your pom.xml file.
@@ -18,21 +29,6 @@ Add dependency to your pom.xml file.
   </dependency>
 </dependencies>
 ```
-
-### If you use Gradle
-
-Add dependency to your build.gradle file.
-
-```groovy
-dependencies {
-    // use the current latest version
-    compile 'org.sahagin:sahagin-groovy:(TODO)'
-}
-```
-
-### If you use jar file directory
-
-Download sahagin-groovy-(TODO).zip from [here](https://github.com/SahaginOrg/sahagin-groovy/releases) and add all jar files in the zip file to the Groovy class path.
 
 ## 2. Add annotations
 
