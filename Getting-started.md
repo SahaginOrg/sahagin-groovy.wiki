@@ -30,7 +30,7 @@ Add dependency to your pom.xml file.
 </dependencies>
 ```
 
-## 2. Add annotations
+## 2. Add annotations and options
 
 Add @PageDoc annotations to your Geb page object class declarations, add "testDoc" options to content DSLs.
 
