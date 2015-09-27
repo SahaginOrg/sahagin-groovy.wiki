@@ -1,1 +1,1 @@
-See [Q&A](https://github.com/SahaginOrg/sahagin-java/wiki/Q%26A)
+See [here](https://github.com/SahaginOrg/sahagin-java/wiki/Q%26A).
