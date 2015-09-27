@@ -25,6 +25,7 @@ class ContactPage extends Page {
         sendButton { $("input.wpcf7-submit") }
         successMessage { $(name: "success-message") }
     }
+    // define testDoc for each content in contentTestDoc field 
     static contentTestDoc = {
         name { "name" }
         mail { "mail address" }
