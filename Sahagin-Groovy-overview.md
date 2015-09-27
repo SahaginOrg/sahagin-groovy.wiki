@@ -17,15 +17,23 @@ This is the Geb page object class with Sahagin-Groovy testDoc:
 class ContactPage extends Page {
     static url = "http://www-demo.trident-qa.com/en/contact"
     static content = {
-        name (testDoc: "name") { $(name: "your-name") }
-        mail (testDoc: "mail address") { $(name: "your-email") }
-        organization (testDoc: "organization"){ $(name: "your-organization") }
-        subject (testDoc: "subject"){ $(name: "your-subject") }
-        message (testDoc: "inquiry content") { $(name: "your-message") }
+        name { $(name: "your-name") }
+        mail { $(name: "your-email") }
+        organization { $(name: "your-organization") }
+        subject { $(name: "your-subject") }
+        message { $(name: "your-message") }
         sendButton { $("input.wpcf7-submit") }
         successMessage { $(name: "success-message") }
     }
-    
+    static contentTestDoc = {
+        name { "name" }
+        mail { "mail address" }
+        organization { "organization" }
+        subject { "subject" }
+        message { "inquiry cotent" }
+        successMessage { "success message" }
+    }
+
     @TestDoc("send inquiry")
     void send() {
         sendButton.click()
