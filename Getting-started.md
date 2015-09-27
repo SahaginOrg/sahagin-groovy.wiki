@@ -32,7 +32,7 @@ Add dependency to your pom.xml file.
 
 ## 2. Add annotations and options
 
-Add @PageDoc annotations to your Geb page object class declarations, add "testDoc" options to content DSLs.
+Add @PageDoc annotations to your Geb page object class declarations, and define testDoc for each page object content in "contentTestDoc" field.
 
 ```Groovy
 import geb.Page
@@ -43,8 +43,13 @@ import org.sahagin.runlib.external.TestDoc
 class ContactPage extends Page {
     static url = "...."
     static content = {
-        name (testDoc: "name") { $(name: "your-name") }
-        mail (testDoc: "mail address") { $(name: "your-mail") }
+        name { $(name: "your-name") }
+        mail { $(name: "your-mail") }
+        ....
+    }
+    static contentTestDoc = {
+        name { "name" }
+        mail { "mail address" }
         ....
     }
 
@@ -54,7 +59,7 @@ class ContactPage extends Page {
 
 You can also add @TestDoc annotations to test methods just like Sahagin-Java, see [2. Add annotations](https://github.com/SahaginOrg/sahagin-java/wiki/Getting-started#2-add-annotations) of Sahagin-Java.
 
-Content DSLs without testDoc option, or classes or methods without the annotations, are also displayed on the Sahagin report, so you don't need to add them to all your content DSLs, classes and methods.
+Content DSLs without contentTestDoc, or classes or methods without the annotations, are also displayed on the Sahagin report, so you don't need to add them to all your content DSLs, classes and methods.
 
 ## 3. Screen capture set up
 
