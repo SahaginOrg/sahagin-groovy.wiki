@@ -11,7 +11,7 @@ Add dependency to your build.gradle file.
 ```groovy
 dependencies {
     // use the current latest version
-    compile 'org.sahagin:sahagin-groovy:0.9'
+    compile 'org.sahagin:sahagin-groovy:0.10.1'
 }
 ```
 
@@ -25,7 +25,7 @@ Add dependency to your pom.xml file.
     <groupId>org.sahagin</groupId>  
     <artifactId>sahagin-groovy</artifactId>  
     <!-- use the current latest version --> 
-    <version>0.9</version>
+    <version>0.10.1</version>
   </dependency>
 </dependencies>
 ```
